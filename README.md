@@ -31,6 +31,12 @@
 - `protocol/`——节点读写协议；
 - `ledger/`——建仓与部署台账（只增不覆盖）。
 
+## 手机端实装（2026-12-30 增补）
+
+- **零安装路径（推荐）**：手机浏览器打开引导页即视为挂接——<https://huodouai.com/shenshi/boot.html>；页面内嵌内核索引摘要与启动四步说明，数据走云端中枢，手机端不落全量；
+- **Termux 完整路径**：`pkg install git -y && git clone https://github.com/tanbopiao/shenshi.git && cd shenshi && cat BOOTSTRAP.md`；
+- 引导页源码：`deploy/shenshi-boot-mobile.html`（本仓同步维护，部署走 huodouai.com 统一通道）。
+
 ## 效力
 
 本仓遵循元法七十六条记忆内核法则与元法七十五条候鸟生存法则（文件当命根）：仓库齐备，则任何平台断供、任何执行器更换，体系都能在任意新驿站重建运行态。修改或废止须经宗源明确指令。

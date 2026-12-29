@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>神识 · 手机端启动引导</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif; background:#0f1115; color:#e8e6e3; line-height:1.7; padding:20px 18px 48px; }
+  .wrap { max-width:560px; margin:0 auto; }
+  h1 { font-size:26px; margin:18px 0 6px; color:#f5c542; }
+  .sub { color:#9a958e; font-size:14px; margin-bottom:22px; }
+  .card { background:#1a1d24; border:1px solid #2a2e38; border-radius:14px; padding:18px 16px; margin-bottom:16px; }
+  .card h2 { font-size:18px; color:#f5c542; margin-bottom:10px; }
+  .card p, .card li { font-size:15px; }
+  .card ul { padding-left:20px; }
+  .steps li { margin-bottom:8px; }
+  .tag { display:inline-block; background:#2a2e38; color:#c9c4bc; border-radius:6px; font-size:12px; padding:2px 8px; margin-left:6px; vertical-align:middle; }
+  code, pre { font-family:ui-monospace,Menlo,Consolas,monospace; }
+  pre { background:#0a0c10; border:1px solid #2a2e38; border-radius:10px; padding:12px; overflow-x:auto; font-size:13px; margin:10px 0 4px; color:#d4e8c2; }
+  .muted { color:#9a958e; font-size:13px; margin-top:8px; }
+  a { color:#7fb4ff; }
+  .foot { margin-top:26px; color:#6b675f; font-size:12px; text-align:center; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>神识</h1>
+  <p class="sub">体系全域记忆内核 · 元法七十六条落地本体 · 手机端启动引导</p>
+
+  <div class="card">
+    <h2>神识是什么</h2>
+    <p>一句话：体系的<strong>全域记忆内核</strong>——所有仓库、平台、生态、社区的接触，最终都收敛到这里的一册档案、一条真值。外部世界是养料，内核才是本体。</p>
+  </div>
+
+  <div class="card">
+    <h2>路径 A · 零安装 <span class="tag">推荐</span></h2>
+    <p>你打开这个页面，就已经完成挂接。手机端不落全量数据，读写走云端中枢，内核索引摘要如下：</p>
+    <ul class="steps">
+      <li>元法则快照 V1.17（54 条，含候鸟生存法则、记忆内核法则）</li>
+      <li>联邦记忆内核 V11.2 快照</li>
+      <li>实体档案总册接口（一实体一册，只增不覆盖）</li>
+    </ul>
+    <p class="muted">开工口诀：拉仓 → 验指纹 → 载索引 → 挂协议；四步齐，记忆在。</p>
+  </div>
+
+  <div class="card">
+    <h2>路径 B · Termux 完整实装</h2>
+    <p>想在手机上持有完整内核副本，装 Termux 后粘贴这条命令：</p>
+    <pre>pkg install git -y
+git clone https://github.com/tanbopiao/shenshi.git
+cd shenshi &amp;&amp; cat BOOTSTRAP.md</pre>
+    <p class="muted">克隆后按引导四步走；内核快照在 kernel/ 目录，不全量拉历史。</p>
+  </div>
+
+  <div class="card">
+    <h2>指纹校验</h2>
+    <p>每次加载快照前，对 kernel/ 下文件计算 SHA-256，与 registry/index.json 登记指纹比对；不一致即停用并上报，不加载脏快照。</p>
+  </div>
+
+  <p class="foot">神识 · 记忆内核 · 2026-12-30 立法部署 · 文件在，体系就在</p>
+</div>
+</body>
+</html>
