@@ -37,6 +37,10 @@
 - **Termux 完整路径**：`pkg install git -y && git clone https://github.com/tanbopiao/shenshi.git && cd shenshi && cat BOOTSTRAP.md`；
 - 引导页源码：`deploy/shenshi-boot-mobile.html`（本仓同步维护，部署走 huodouai.com 统一通道）。
 
+## 入会验证（2026-12-30 增补）
+
+读开放、写设门：任何节点拉仓或打开引导页即可读内核；要获得写权限须过入会验证（状态牌 → 同源质询 → 入会册登记）。流程与锚点指纹见 `protocol/membership-gate.md`；应答锚点明文只存内部区与云端中枢，不入本仓。
+
 ## 效力
 
 本仓遵循元法七十六条记忆内核法则与元法七十五条候鸟生存法则（文件当命根）：仓库齐备，则任何平台断供、任何执行器更换，体系都能在任意新驿站重建运行态。修改或废止须经宗源明确指令。

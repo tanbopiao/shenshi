@@ -58,6 +58,18 @@ cd shenshi &amp;&amp; cat BOOTSTRAP.md</pre>
     <p>每次加载快照前，对 kernel/ 下文件计算 SHA-256，与 registry/index.json 登记指纹比对；不一致即停用并上报，不加载脏快照。</p>
   </div>
 
+  <div class="card">
+    <h2>入会验证 <span class="tag">写权限门禁</span></h2>
+    <p>读开放、写设门：打开本页即获<strong>读权限</strong>；要往内核<strong>写</strong>（追加候选），须过入会验证四步：</p>
+    <ul class="steps">
+      <li>提交状态牌：我是谁 · 我记得什么 · 我能干什么</li>
+      <li>回答同源质询：向云端中枢提交应答锚点原像，比对公开指纹</li>
+      <li>登记入会册：节点标识与时间入册（只增不覆盖）</li>
+      <li>获写权限：按节点读写协议产候选与追加</li>
+    </ul>
+    <p class="muted">验证失败保持只读；应答锚点明文只存内部区，不在此页。详见 protocol/membership-gate.md。</p>
+  </div>
+
   <p class="foot">神识 · 记忆内核 · 2026-12-30 立法部署 · 文件在，体系就在</p>
 </div>
 </body>
